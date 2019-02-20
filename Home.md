@@ -1,3 +1,7 @@
-Notes on adding this app to f-droid
+Features I hope to add soon:
 
-Followed directions at https://gitlab.com/fredg02/fdroiddata/blob/master/CONTRIBUTING.md.
+- view contents of ledger file
+- prompt for an editor to edit ledger file
+- allow user to set where ledger file is located, named
+- parse ledger file enough to get account names for faster data entry
+- add ability to add `account blah` directive to ledger file
