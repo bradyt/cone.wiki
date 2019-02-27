@@ -7,8 +7,8 @@ Features I hope to add soon (or notes on issues):
 
 - add logging to prevent print statements from being committed to history
   - Hmm, maybe good starting place: https://flutter.dev/docs/testing/debugging
-- When validating for a single posting, and it is not yet a virtual posting, offer to make it so
 - create some dropdown or completion for inputting the account name in data entry form
+- When validating for a single posting, and it is not yet a virtual posting, offer to make it so
 - view contents of ledger file
 - prompt for an editor to edit ledger file
 - allow user to set where ledger file is located, named
