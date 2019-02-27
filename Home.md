@@ -1,5 +1,12 @@
+Features add but waiting to make it into release (could be held up at fdroid, etc)
+
+- Set file location to `Documents/cone/.cone.ledger.txt`
+- Fix/improve field validation
+
 Features I hope to add soon (or notes on issues):
 
+- add logging to prevent print statements from being committed to history
+- create some dropdown or completion for inputting the account name in data entry form
 - view contents of ledger file
 - prompt for an editor to edit ledger file
 - allow user to set where ledger file is located, named
