@@ -6,6 +6,7 @@ Features add but waiting to make it into release (could be held up at fdroid, et
 Features I hope to add soon (or notes on issues):
 
 - add logging to prevent print statements from being committed to history
+  - Hmm, maybe good starting place: https://flutter.dev/docs/testing/debugging
 - create some dropdown or completion for inputting the account name in data entry form
 - view contents of ledger file
 - prompt for an editor to edit ledger file
