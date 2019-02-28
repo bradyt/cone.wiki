@@ -11,6 +11,14 @@ Features implemented in other branches
 
 Features we hope to add soon (or notes on issues):
 
+- [ ] the issue with flutter, androidx, etc, is becoming a bit
+      difficult, so I'd like to explore reproducibility in Docker very
+      soon.
+- [ ] try Pierre's suggestions at
+    https://gitlab.com/fdroid/fdroiddata/merge_requests/4533#note_145863735,
+    "I recently discovered that pub get is not needed because build
+    apk already calls it automatically (see !3644 (comment 145272571))
+    so I think you can safely remove this line."
 - [ ] try to reproduce issues with contributing, `simple_permissions`
   - much thanks to <redacted> for locating this issue
   - [ ] try nuking flutter's .pub-cache to see if reproducible
@@ -18,6 +26,7 @@ Features we hope to add soon (or notes on issues):
         androidx, especially the message about no such files, or
         switching to `android/` directory
   - [ ] the solution may also be to use a different plugin
+- [ ] try `fdroid build` to experiment with builds and project layouts
 - [ ] create some dropdown or completion for inputting the account
       name in data entry form
   - [ ] parse ledger file enough to get account names for faster data
@@ -25,8 +34,11 @@ Features we hope to add soon (or notes on issues):
   - [ ] Try to create some convenient workflow for hacking on the
         ledger parser while using it both in the flutter app, and the
         cone cli.
-        - I wonder if we can just build the cli with the flutter sdk
-        - Or do we need to somehow share or split out the parser.
+          - I wonder if we can just build the cli with the flutter sdk
+          - Or do we need to somehow share or split out the parser.
+              - This might help
+                https://www.dartlang.org/tools/pub/dependencies#dependency-sources
+                https://www.dartlang.org/guides/libraries/create-library-packages
 - [ ] add ability to add `account blah` directive to ledger file
 - [ ] add logging to prevent print statements from being committed to
       history
@@ -40,6 +52,9 @@ Features we hope to add soon (or notes on issues):
 - [ ] When validating for a single posting, and it is not yet a
       virtual posting, offer to make it so
 - [ ] allow user to set where ledger file is located, named
+- [ ] consider tools like fastlane
+- [ ] TAB key should go to next field, when entering data with
+      physical keyboard
 - [ ] reconsider the security of using ledger file in external private
       storage
       (`Android/data/info.tangential.cone/files/.cone.ledger.txt`).
@@ -63,3 +78,5 @@ Features we hope to add soon (or notes on issues):
   - "Yeah, YNAB had it"
   - "I've read a little and you can use ledger w/ gnuplot to do it on
     your computer"
+
+fdroid checkupdates I believe, not sure if some internal state picked up 1.0, though. Maybe you could switch to a v0.1 tag scheme, but I would propose to talk to BubuIIC or _hc for that first
