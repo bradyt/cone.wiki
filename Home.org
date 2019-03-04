@@ -12,7 +12,7 @@ Features implemented in other branches
 
 Features we hope to add soon (or notes on issues):
 
-- androidx issue moved to [[androidx.md][androidx]]
+- androidx issue moved to [[androidx][androidx]]
 - [ ] the issue with flutter, androidx, etc, is becoming a bit difficult,
   so I'd like to explore reproducibility in Docker very soon.
 - [ ] try Pierre's suggestions at
