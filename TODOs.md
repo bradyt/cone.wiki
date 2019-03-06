@@ -13,6 +13,9 @@
 
 ## TODO later
 
+- [ ] migrate to androidx
+- [ ] update details of project to that of current `flutter create`
+      template
 - [ ] add tests
 - [ ] start an ios branch
 - [ ] dropdown picker for account names
