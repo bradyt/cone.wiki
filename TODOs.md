@@ -15,6 +15,8 @@
 - [ ] add notes on setup for contributing
 - [ ] research how fastlane might benefit project in early stages
 - [ ] work on cli, to make working on parser easier
+- [ ] make default currency configurable
+- [ ] add languages, such as Spanish, Chinese, Russian
 
 ## DONE (or partially done) but not yet on master
 
