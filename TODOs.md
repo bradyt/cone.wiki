@@ -13,6 +13,7 @@
 - [ ] add tests
 - [ ] start an ios branch
 - [ ] research if there's better logging idioms than `print`
+       - some idiomatic might ve described at https://medium.com/flutter-community/debugprint-and-the-power-of-hiding-and-customizing-your-logs-in-dart-86881df05929
 - [ ] research how fastlane might benefit project in early stages
 - [ ] work on cli, to make working on parser easier
 - [ ] make default currency configurable
