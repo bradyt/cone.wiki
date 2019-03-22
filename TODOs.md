@@ -1,15 +1,13 @@
 
 ## TODO soon
 
+- [ ] try suggestion widget
+- [ ] add parser code
 - [ ] dropdown picker for account names
 - [ ] continue efforts on user configurability of ledger location
 
 ## TODO later
 
-- [ ] add notes on setup for contributing
-- [ ] migrate to androidx
-- [ ] update details of project to that of current `flutter create`
-      template
 - [ ] add tests
 - [ ] start an ios branch
 - [ ] research if there's better logging idioms than `print`
@@ -21,6 +19,9 @@
 
 ## DONE (or partially done) but not yet on master
 
+- [x] update details of project to that of current `flutter create`
+      template
+- [x] migrate to androidx
 - [x] clarify issue with androix and url_launcher, confirm if
       reproducible on other machines. ideal might be if tested in a
       docker image for reproducibility.
