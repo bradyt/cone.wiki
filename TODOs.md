@@ -30,3 +30,13 @@
       f-droid, package managers, etc.
 - [ ] work on parser
 - [x] parse account directives
+
+### rebasing
+
+- [x] add pubspec.lock
+- [x] ios files
+- [x] migrate to androidx
+- [x] new flutter create
+- [x] remove version constraints
+- [x] switch permission package
+- [x] android suggests updating gradle
