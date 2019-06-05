@@ -5,6 +5,7 @@
 - [ ] add parser code
 - [ ] dropdown picker for account names
 - [ ] continue efforts on user configurability of ledger location
+- [ ] make default currency configurable
 
 ## TODO later
 
@@ -14,7 +15,6 @@
       - some idiomatic might be described at https://medium.com/flutter-community/debugprint-and-the-power-of-hiding-and-customizing-your-logs-in-dart-86881df05929
 - [ ] research how fastlane might benefit project in early stages
 - [ ] work on cli, to make working on parser easier
-- [ ] make default currency configurable
 - [ ] add languages, such as Spanish, Chinese, Russian
 
 ## DONE (or partially done) but not yet on master
