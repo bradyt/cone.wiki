@@ -9,6 +9,7 @@ A few notes on setting up an environment for cone development
     - install an emulator
       - which includes:
         - some confusing avd stuff
+- go to cone directory and try `flutter build apk`
 
 
 - androidx headaches:
