@@ -16,6 +16,7 @@
 - [ ] research how fastlane might benefit project in early stages
 - [ ] work on cli, to make working on parser easier
 - [ ] add languages, such as Spanish, Chinese, Russian
+- [ ] allow user to make templates for faster data entry of common purchases
 
 ## DONE (or partially done) but not yet on master
 

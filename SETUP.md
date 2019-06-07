@@ -4,12 +4,13 @@ A few notes on setting up an environment for cone development
 - go do the flutter install
   - which includes:
     - install flutter
-    - install android-sdk
-    - install android studio and let it install android-sdk for you
+    - install android studio (see android docs if you want to avoid)
     - install an emulator
       - which includes:
         - some confusing avd stuff
 - go to cone directory and try `flutter build apk`
+- adb connect <ip-address>:5555
+- flutter run
 
 
 - androidx headaches:
