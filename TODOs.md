@@ -5,7 +5,6 @@
 - [ ] add parser code
 - [ ] dropdown picker for account names
 - [ ] continue efforts on user configurability of ledger location
-- [ ] make default currency configurable
 
 ## TODO later
 
@@ -33,7 +32,11 @@
 - [ ] work on parser
 - [x] parse account directives
 
-### rebasing
+## DONE but not yet on fdroid
+
+- [x] make default currency configurable
+
+## rebasing
 
 - [x] add pubspec.lock
 - [x] ios files
