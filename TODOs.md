@@ -4,7 +4,6 @@
 - [ ] clean up code in add transaction form
 - [ ] add some tests
 - [ ] add linting workflow suggestions
-- [ ] add languages, such as Spanish, Chinese, Russian
 - [ ] improve selection of currencies, so users can search if they're
       not sure the three letter code, for example Mexican Peso is MXN.
 - [ ] try suggestion widget
