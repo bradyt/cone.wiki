@@ -1,6 +1,12 @@
 
 ## TODO soon
 
+- [ ] clean up code in add transaction form
+- [ ] add some tests
+- [ ] add linting workflow suggestions
+- [ ] add languages, such as Spanish, Chinese, Russian
+- [ ] improve selection of currencies, so users can search if they're
+      not sure the three letter code, for example Mexican Peso is MXN.
 - [ ] try suggestion widget
 - [ ] add parser code
 - [ ] dropdown picker for account names
@@ -14,8 +20,8 @@
       - some idiomatic might be described at https://medium.com/flutter-community/debugprint-and-the-power-of-hiding-and-customizing-your-logs-in-dart-86881df05929
 - [ ] research how fastlane might benefit project in early stages
 - [ ] work on cli, to make working on parser easier
-- [ ] add languages, such as Spanish, Chinese, Russian
 - [ ] allow user to make templates for faster data entry of common purchases
+- [ ] add localization for Chinese, Russian, as desire is raised
 
 ## DONE (or partially done) but not yet on master
 
@@ -31,6 +37,7 @@
       f-droid, package managers, etc.
 - [ ] work on parser
 - [x] parse account directives
+- [x] add es_MX localization
 
 ## DONE but not yet on fdroid
 
