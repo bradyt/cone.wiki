@@ -5,7 +5,7 @@
   - which includes:
     - install flutter
     - install android studio (see android docs if you want to avoid)
-    - install an emulator
+    - install an emulator (optional)
       - which includes:
         - some confusing avd stuff
 - go to cone directory and try `flutter build apk`
