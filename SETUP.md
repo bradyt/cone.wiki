@@ -5,6 +5,7 @@
   - which includes:
     - install flutter
     - install android studio (see android docs if you want to avoid)
+      (optional?)
     - install an emulator (optional)
       - which includes:
         - some confusing avd stuff
