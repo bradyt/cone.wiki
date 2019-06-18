@@ -1,6 +1,7 @@
 
 ## TODO soon
 
+- [ ] add notes on how to add a language to localizations
 - [ ] clean up code in add transaction form
 - [ ] add some tests
 - [ ] add linting workflow suggestions
