@@ -14,6 +14,7 @@
 
 ## TODO later
 
+- [ ] maybe try https://pub.dev/packages/currency_icons or https://pub.dev/packages/country_icons
 - [ ] add tests
 - [ ] start an ios branch
 - [ ] research if there's better logging idioms than `print`
