@@ -1,8 +1,13 @@
 
 ## TODO soon
 
-- [ ] add notes on how to add a language to localizations
-- [ ] clean up code in add transaction form
+- [ ] set up very simple parsing to get account name completion from a
+      dedicated file
+- [ ] try to extend the method of file_picker for our uses
+- [ ] improve the addition of rows UI
+
+## TODO later
+
 - [ ] add some tests
 - [ ] add linting workflow suggestions
 - [ ] improve selection of currencies, so users can search if they're
@@ -11,9 +16,17 @@
 - [ ] add parser code
 - [ ] dropdown picker for account names
 - [ ] continue efforts on user configurability of ledger location
-
-## TODO later
-
+- [ ] add notes on how to add a language to localizations
+- currency issues
+  - [ ] make widget resize to that of contained text
+  - [ ] qwerty option
+  - [ ] decimal separator
+  - [ ] combined amount and currency field
+  - [ ] transpose amount and currency fields
+    - [x] in settings
+    - [ ] automatically based on symbol vs name
+    - [ ] with drag and drop
+    - [ ] with an option in data entry UI
 - [ ] maybe try https://pub.dev/packages/currency_icons or https://pub.dev/packages/country_icons
 - [ ] add tests
 - [ ] start an ios branch
@@ -23,6 +36,10 @@
 - [ ] work on cli, to make working on parser easier
 - [ ] allow user to make templates for faster data entry of common purchases
 - [ ] add localization for Chinese, Russian, as desire is raised
+
+## partially done
+
+- [ ] clean up code in add transaction form
 
 ## DONE (or partially done) but not yet on master
 

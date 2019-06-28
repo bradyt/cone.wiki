@@ -1,0 +1,32 @@
+digraph structs {
+        Transaction -> TransactionState
+        TransactionState -> Scaffold
+        { rank = same; Transaction, TransactionState }
+        Scaffold -> SingleColumnScrollView
+        SingleColumnScrollView -> Column
+        Column -> Row
+        Row -> Padding
+        Padding -> Container
+        DateTextFormField [label = "TextFormField"]
+        Container -> DateTextFormField
+        Row -> Expanded
+        DescTextFormField [label = "TextFormField"]
+        Expanded -> DescTextFormField
+        PostingRow [label = "Row"]
+        Column -> Dismissable [label = "..."]
+        Dismissable -> PostingRow
+        AccountExpanded [label = "Expanded"]
+        PostingRow -> AccountExpanded
+        AccountTextFormField [label = "TextFormField"]
+        AmountTextFormField [label = "TextFormField"]
+        AccountExpanded -> AccountTextFormField
+        AmountPadding [label = "Padding"]
+        PostingRow -> AmountPadding
+        AmountPadding -> AmountContainer
+        AmountContainer -> AmountTextFormField
+        AmountContainer [label = "Container"]
+        CurrencyContainer [label = "Container"]
+        PostingRow -> CurrencyContainer
+        CurrencyContainer -> CurrencyContainerTextFormField
+        CurrencyContainerTextFormField [label = "TextFormField"]
+}

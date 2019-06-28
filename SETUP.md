@@ -24,3 +24,11 @@
   - if you want to migrate to androidx, maybe make a branch to
     experiment, and open Android Studio in the subdirectory `android/`
     and select "migrate to androidx" or whatever
+
+
+# Notes on pushing new version to fdroid
+
+- run fdroid executable from git
+- fetch upstream, merge master
+- update fdroiddata/metadata/info.tangential.cone.yml
+- https://gitlab.com/fdroid/fdroiddata/blob/master/CONTRIBUTING.md#building-it
