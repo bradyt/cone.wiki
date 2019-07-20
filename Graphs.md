@@ -9,4 +9,4 @@ plantuml -tlatex cone.uml
 pdflatex 
 ```
 
-[cone.pdf](cone.pdf)
+[cone.pdf](files/cone.pdf)
