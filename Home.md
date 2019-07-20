@@ -5,3 +5,5 @@ Currently there are TODOs listed at [TODOs](TODOs).
 
 Notes on setting up an environment for contributing are at
 [SETUP](SETUP).
+
+Collecting diagrams to visualize the project at [GRAPHS](GRAPHS).

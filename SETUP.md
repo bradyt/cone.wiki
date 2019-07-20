@@ -16,15 +16,19 @@
     connect <ip-address>:5555`
 - `flutter run`
 
+# Linting
 
-# AndroidX headaches:
+Use for example, `flutter analyze --watch`.
 
-  - if you want to avoid androidx, make sure none of the pub packages
-    you need are versions after _they_ migrated to androidx
-  - if you want to migrate to androidx, maybe make a branch to
-    experiment, and open Android Studio in the subdirectory `android/`
-    and select "migrate to androidx" or whatever
+# Screenshots
 
+In one terminal, use `flutter run`, and note the observatory uri.
+
+In a second terminal, use
+
+```
+flutter screenshot --type=rasterizer --observatory-uri=<uri-from-above>
+```
 
 # Notes on pushing new version to fdroid
 

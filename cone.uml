@@ -1,0 +1,194 @@
+@startuml
+set namespaceSeparator ::
+
+class "cone::src::home.dart::Home" {
+  +HomeState createState()
+}
+
+"flutter::src::widgets::framework.dart::StatefulWidget" <|-- "cone::src::home.dart::Home"
+
+class "cone::src::home.dart::HomeState" {
+  +SharedPreferences sharedPreferences
+  +String ledgerFileUri
+  +String fileContents
+  +String code
+  +String message
+  +void didChangeDependencies()
+  +Widget build()
+}
+
+"cone::src::home.dart::HomeState" o-- "shared_preferences::shared_preferences.dart::SharedPreferences"
+"flutter::src::widgets::framework.dart::State<T>" <|-- "cone::src::home.dart::HomeState"
+
+class "cone::src::cone_localizations.dart::ConeLocalizations" {
+  +Locale locale
+  {static} -Map<String, Map<String, String>> _localizedValues
+  +NumberFormat numberFormat
+  +String currencyName
+  +String date
+  +String description
+  +String account
+  +String enterADate
+  +String tryRFC3339
+  +String enterADescription
+  +String enterAnAccount
+  +String enterAnAmount
+  +String secondEmptyAmount
+  +String settings
+  +String addTransaction
+  +String defaultCurrency
+  +String currencyOnLeft
+  +String enterDefaultCurrency
+  +String submit
+  {static} +ConeLocalizations of()
+}
+
+"cone::src::cone_localizations.dart::ConeLocalizations" o-- "dart::ui::Locale"
+"cone::src::cone_localizations.dart::ConeLocalizations" o-- "intl::intl.dart::NumberFormat"
+
+class "cone::src::cone_localizations.dart::ConeLocalizationsDelegate" {
+  +bool isSupported()
+  +Future load()
+  +bool shouldReload()
+}
+
+"flutter::src::widgets::localizations.dart::LocalizationsDelegate<T>" <|-- "cone::src::cone_localizations.dart::ConeLocalizationsDelegate"
+
+class "cone::src::add_transaction.dart::AddTransaction" {
+  +AddTransactionState createState()
+}
+
+"flutter::src::widgets::framework.dart::StatefulWidget" <|-- "cone::src::add_transaction.dart::AddTransaction"
+
+class "cone::src::add_transaction.dart::AddTransactionState" {
+  +TextEditingController dateController
+  +TextEditingController descriptionController
+  +FocusNode dateFocus
+  +FocusNode descriptionFocus
+  +String ledgerFileUri
+  +String defaultCurrency
+  -GlobalKey<FormState> _formKey
+  +List<PostingModel> postingModels
+  +void initState()
+  +void didChangeDependencies()
+  +Widget build()
+  +Future submitTransaction()
+  +Row dateAndDescriptionWidget()
+  +TextFormField dateFormField()
+  +Future chooseDate()
+  +DateTime convertToDate()
+  +TextFormField descriptionFormField()
+  +void fieldFocusChange()
+}
+
+"cone::src::add_transaction.dart::AddTransactionState" o-- "flutter::src::widgets::editable_text.dart::TextEditingController"
+"cone::src::add_transaction.dart::AddTransactionState" o-- "flutter::src::widgets::focus_manager.dart::FocusNode"
+"cone::src::add_transaction.dart::AddTransactionState" o-- "flutter::src::widgets::framework.dart::GlobalKey<FormState>"
+"flutter::src::widgets::framework.dart::State<T>" <|-- "cone::src::add_transaction.dart::AddTransactionState"
+
+class "cone::src::posting_widget.dart::PostingWidget" {
+  +BuildContext context
+  +int index
+  +PostingModel postingModel
+  +FocusNode nextPostingFocus
+  +String amountHintText
+  +Widget build()
+}
+
+"cone::src::posting_widget.dart::PostingWidget" o-- "flutter::src::widgets::framework.dart::BuildContext"
+"cone::src::posting_widget.dart::PostingWidget" o-- "cone::src::posting_model.dart::PostingModel"
+"cone::src::posting_widget.dart::PostingWidget" o-- "flutter::src::widgets::focus_manager.dart::FocusNode"
+"flutter::src::widgets::framework.dart::StatelessWidget" <|-- "cone::src::posting_widget.dart::PostingWidget"
+
+class "cone::src::posting_widget.dart::AmountWidget" {
+  +BuildContext context
+  +PostingModel postingModel
+  +FocusNode nextPostingFocus
+  +String amountHintText
+  +Widget build()
+}
+
+"cone::src::posting_widget.dart::AmountWidget" o-- "flutter::src::widgets::framework.dart::BuildContext"
+"cone::src::posting_widget.dart::AmountWidget" o-- "cone::src::posting_model.dart::PostingModel"
+"cone::src::posting_widget.dart::AmountWidget" o-- "flutter::src::widgets::focus_manager.dart::FocusNode"
+"flutter::src::widgets::framework.dart::StatelessWidget" <|-- "cone::src::posting_widget.dart::AmountWidget"
+
+class "cone::src::posting_widget.dart::CurrencyWidget" {
+  +BuildContext context
+  +PostingModel postingModel
+  +FocusNode nextPostingFocus
+  +bool currencyOnLeft
+  +Widget build()
+}
+
+"cone::src::posting_widget.dart::CurrencyWidget" o-- "flutter::src::widgets::framework.dart::BuildContext"
+"cone::src::posting_widget.dart::CurrencyWidget" o-- "cone::src::posting_model.dart::PostingModel"
+"cone::src::posting_widget.dart::CurrencyWidget" o-- "flutter::src::widgets::focus_manager.dart::FocusNode"
+"flutter::src::widgets::framework.dart::StatelessWidget" <|-- "cone::src::posting_widget.dart::CurrencyWidget"
+
+class "cone::src::posting_widget.dart::GetAccounts" {
+  {static} +Future getAccounts()
+}
+
+class "cone::src::posting_model.dart::PostingModel" {
+  +Key key
+  +TextEditingController accountController
+  +TextEditingController amountController
+  +TextEditingController currencyController
+  +FocusNode accountFocus
+  +FocusNode amountFocus
+  +FocusNode currencyFocus
+}
+
+"cone::src::posting_model.dart::PostingModel" o-- "flutter::src::foundation::key.dart::Key"
+"cone::src::posting_model.dart::PostingModel" o-- "flutter::src::widgets::editable_text.dart::TextEditingController"
+"cone::src::posting_model.dart::PostingModel" o-- "flutter::src::widgets::focus_manager.dart::FocusNode"
+
+class "cone::src::settings_model.dart::SettingsModel" {
+  -String _ledgerFileUri
+  -String _ledgerFileDisplayName
+  -String _defaultCurrency
+  -bool _currencyOnLeft
+  +SharedPreferences prefs
+  +SharedPreferences sharedPreferences
+  +String ledgerFileUri
+  +String ledgerFileDisplayName
+  +String defaultCurrency
+  +bool currencyOnLeft
+}
+
+"cone::src::settings_model.dart::SettingsModel" o-- "shared_preferences::shared_preferences.dart::SharedPreferences"
+"flutter::src::foundation::change_notifier.dart::ChangeNotifier" <|-- "cone::src::settings_model.dart::SettingsModel"
+
+class "cone::src::transaction.dart::Transaction" {
+  +String date
+  +String description
+  +List<Posting> postings
+  +String toString()
+}
+
+class "cone::src::transaction.dart::Posting" {
+  +String account
+  +String amount
+  +String currency
+  +bool currencyOnLeft
+  +Key key
+  +String toString()
+}
+
+"cone::src::transaction.dart::Posting" o-- "flutter::src::foundation::key.dart::Key"
+
+class "cone::src::file_contents_model.dart::FileContentsModel" {
+  +String ledgerFileContents
+}
+
+"flutter::src::foundation::change_notifier.dart::ChangeNotifier" <|-- "cone::src::file_contents_model.dart::FileContentsModel"
+
+class "cone::src::settings.dart::Settings" {
+  +Widget build()
+}
+
+"flutter::src::widgets::framework.dart::StatelessWidget" <|-- "cone::src::settings.dart::Settings"
+
+
+@enduml

@@ -1,20 +1,27 @@
 
 ## TODO soon
 
-- [ ] set up very simple parsing to get account name completion from a
-      dedicated file
-- [ ] try to extend the method of file_picker for our uses
+- [ ] add some tests
+- [ ] try flutter snapshots plugin to provide screenshots for fdroid
 - [ ] improve the addition of rows UI
+- [ ] cleanup the date item
+- [ ] try developing on desktop
+- [ ] ensure app works at various
+- [ ] improve logging in java channel
+- [ ] investigate all the methods leading up to the box issue, such as permissions, etc
+- [ ] add persistent permissions
 
 ## TODO later
 
-- [ ] add some tests
+- [ ] press back twice to leave app from home page
+- [ ] determine if we can specify multiple mime types, or use a
+      heuristic to check if a file contains plain text
+- [ ] refactor append to only look at previous contents, not edit. use
+      trim in transaction's print if needed
 - [ ] add linting workflow suggestions
 - [ ] improve selection of currencies, so users can search if they're
       not sure the three letter code, for example Mexican Peso is MXN.
-- [ ] try suggestion widget
 - [ ] add parser code
-- [ ] dropdown picker for account names
 - [ ] continue efforts on user configurability of ledger location
 - [ ] add notes on how to add a language to localizations
 - currency issues
@@ -36,6 +43,10 @@
 - [ ] work on cli, to make working on parser easier
 - [ ] allow user to make templates for faster data entry of common purchases
 - [ ] add localization for Chinese, Russian, as desire is raised
+- [ ] consider details at https://directory.fsf.org/wiki/Free_Software_Directory:Requirements
+- [ ] https://www.gnu.org/licenses/gpl-howto.en.html
+- [ ] fill column
+- [ ] basic offset
 
 ## partially done
 
@@ -45,28 +56,10 @@
 
 - [x] update details of project to that of current `flutter create`
       template
-- [x] migrate to androidx
-- [x] clarify issue with androix and url_launcher, confirm if
-      reproducible on other machines. ideal might be if tested in a
-      docker image for reproducibility.
-      https://github.com/flutter/flutter/issues/28813
 - [ ] refactor repo to contain flutter project, cli project, file
       parsing project. ensure this refactoring is compatible with
       f-droid, package managers, etc.
 - [ ] work on parser
-- [x] parse account directives
-- [x] add es_MX localization
 
 ## DONE but not yet on fdroid
 
-- [x] make default currency configurable
-
-## rebasing
-
-- [x] add pubspec.lock
-- [x] ios files
-- [x] migrate to androidx
-- [x] new flutter create
-- [x] remove version constraints
-- [x] switch permission package
-- [x] android suggests updating gradle
