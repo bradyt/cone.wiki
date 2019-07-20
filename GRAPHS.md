@@ -8,3 +8,5 @@ plantuml -tlatex cone.uml
 # pdflatex (e.g., MacTeX)
 pdflatex 
 ```
+
+[cone.pdf](cone.pdf)
