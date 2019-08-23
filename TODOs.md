@@ -11,6 +11,11 @@
 - [ ] investigate all the methods leading up to the box issue, such as permissions, etc
 - [ ] add persistent permissions
 
+- review fdroid build notes
+  - https://gitlab.com/fdroid/fdroidserver/issues/511
+  - https://gitlab.com/fdroid/fdroiddata/merge_requests/3739
+  - review the gradle build file
+
 ## TODO later
 
 - [ ] press back twice to leave app from home page
