@@ -36,3 +36,16 @@ flutter screenshot --type=rasterizer --observatory-uri=<uri-from-above>
 - fetch upstream, merge master
 - update fdroiddata/metadata/info.tangential.cone.yml
 - https://gitlab.com/fdroid/fdroiddata/blob/master/CONTRIBUTING.md#building-it
+
+```
+fdroid checkupdates info.tangential.cone
+```
+
+# Notes on pushing new version to google play
+
+Make sure the app signing keys are available. Do a flutter clean to
+make sure the app builds cleanly. Then flutter build appbundle. I
+usually create an internal release, to make sure things install
+correctly. Then it's more or less a toggle to put it on google play.
+And I think the total time of waiting is from time of upload to the
+internal release, so no time is really lost.
