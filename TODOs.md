@@ -1,6 +1,8 @@
 
 ## TODO soon
 
+- fix layout of project, with respect to a README, etc
+
 ## TODO later
 
 - [ ] now that we are allowing another mimetype, add heuristics
