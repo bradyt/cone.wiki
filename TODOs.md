@@ -20,6 +20,8 @@
   - https://github.com/dart-lang/stagehand/blob/master/pubspec.yaml#L22
   - https://github.com/dart-lang/dartdoc/blob/master/bin/dartdoc.dart#L46
   - https://github.com/flutter/flutter/blob/master/packages/flutter_tools/bin/flutter_tools.dart#L7
+  - https://github.com/dart-lang/sdk/issues/26578
+    a little discussion on distributing clis
 
 - [ ] try flutter snapshots plugin to provide screenshots for fdroid
 - [ ] improve the addition of rows UI
