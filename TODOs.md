@@ -1,7 +1,26 @@
 
 ## TODO soon
 
-- [ ] add some tests
+## TODO later
+
+- [ ] now that we are allowing another mimetype, add heuristics
+  - make mimetype viewable by user
+  - make contents of file viewable by user, even after the planned changes to homescreen
+  - add tests for different line endings, different file encodings, maybe even right to left text
+  - experiment with heuristics for reasonable data. parsing the file
+    and finding transactions, etc, is one clue. but if the parsing is
+    only looking for positive results, as we do now, it's not telling
+    us if the ledger file is invalid.
+    - we could consider some existing dart tools
+      - https://pub.dev/packages/validators
+      - https://pub.dev/packages?q=convert
+
+- [ ] look for idioms for clis written for dart apps
+  - https://github.com/dart-lang/sdk/blob/master/runtime/bin/main_options.cc
+  - https://github.com/dart-lang/stagehand/blob/master/pubspec.yaml#L22
+  - https://github.com/dart-lang/dartdoc/blob/master/bin/dartdoc.dart#L46
+  - https://github.com/flutter/flutter/blob/master/packages/flutter_tools/bin/flutter_tools.dart#L7
+
 - [ ] try flutter snapshots plugin to provide screenshots for fdroid
 - [ ] improve the addition of rows UI
 - [ ] cleanup the date item
@@ -9,14 +28,11 @@
 - [ ] ensure app works at various
 - [ ] improve logging in java channel
 - [ ] investigate all the methods leading up to the box issue, such as permissions, etc
-- [ ] add persistent permissions
 
 - review fdroid build notes
   - https://gitlab.com/fdroid/fdroidserver/issues/511
   - https://gitlab.com/fdroid/fdroiddata/merge_requests/3739
   - review the gradle build file
-
-## TODO later
 
 - [ ] press back twice to leave app from home page
 - [ ] determine if we can specify multiple mime types, or use a
@@ -67,4 +83,3 @@
 - [ ] work on parser
 
 ## DONE but not yet on fdroid
-
