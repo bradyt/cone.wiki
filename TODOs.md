@@ -7,6 +7,12 @@
 
 ## TODO later
 
+- [ ] planning on removing the complicated logic that tries to guess
+      at user's locale for initial value of default currency. it was
+      tangled with the logic to get the locale for language.
+      - maybe we can revisit this later with a property call that
+        doesn't require being in the MaterialApp context.
+
 - [ ] now that we are allowing another mimetype, add heuristics
   - make mimetype viewable by user
   - make contents of file viewable by user, even after the planned changes to homescreen
