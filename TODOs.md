@@ -2,6 +2,8 @@
 ## TODO soon
 
 - fix layout of project, with respect to a README, etc
+- lift journal contents to a provider at top of widget tree, before
+  continuing on lifting more business logic out of presentation
 
 ## TODO later
 
