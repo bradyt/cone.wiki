@@ -8,4 +8,4 @@ Notes on setting up an environment for contributing are at
 
 Collecting diagrams to visualize the project at [Graphs](Graphs).
 
-Similar apps [Mobile Ledgers](Mobile_Ledgers).
+Similar apps [Mobile Ledgers](Mobile Ledgers).
