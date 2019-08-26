@@ -11,13 +11,13 @@ some of the projects pushing forward in this frontier.
 - MoLe
   - https://mole.ktnx.net
   - https://f-droid.org/en/packages/net.ktnx.mobileledger/
-- beancount mobile
+- Beancount Mobile
   - https://github.com/xuhcc/beancount-mobile
   - https://play.google.com/store/apps/details?id=link.beancount.mobile
-- cashier
+- Cashier
   - https://gitlab.com/alensiljak/cashier
   - https://cashier.alensiljak.eu.org/favourites
-- beancount-ionic
+- Beancount Ionic
   - https://gitlab.com/alex_ford/beancount-ionic
 - Ledger Expense Tracking
   - https://github.com/jduepmeier/ledger-app
