@@ -7,3 +7,5 @@ Notes on setting up an environment for contributing are at
 [SETUP](SETUP).
 
 Collecting diagrams to visualize the project at [Graphs](Graphs).
+
+Similar apps [Mobile Ledgers](Mobile_Ledgers).
