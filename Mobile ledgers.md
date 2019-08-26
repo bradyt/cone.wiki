@@ -1,6 +1,6 @@
 
-The ecosystem of mobile plain text ledger apps is very young. Here are
-some of the projects pushing forward in this frontier.
+The ecosystem of mobile-friendly plain text ledger apps is very young.
+Here are some of the projects pushing forward in this frontier.
 
 (A similar list is kept at https://plaintextaccounting.org/#ui-mobile.)
 
