@@ -4,25 +4,6 @@ Here are some of the projects pushing forward in this frontier.
 
 (A similar list is kept at https://plaintextaccounting.org/#ui-mobile.)
 
-- cone
-  - Dart, Flutter
-  - Status: "Warning: the app occasionally does not save a transaction to
-    file; see https://github.com/bradyt/cone/issues/23"
-  - Source: https://github.com/bradyt/cone/
-  - F-Droid: https://f-droid.org/packages/info.tangential.cone/
-  - Google Play: https://play.google.com/store/apps/details?id=info.tangential.cone
-  - Permissions: None
-- MoLe
-  - Java, Android
-  - Status: "MoLe is known to work with hledger-web versions 1.10 and 1.14."
-  - Website: https://mole.ktnx.net
-  - F-Droid: https://f-droid.org/en/packages/net.ktnx.mobileledger/
-  - Permissions: Internet
-- Beancount Mobile
-  - Typescript, React
-  - Source: https://github.com/xuhcc/beancount-mobile
-  - Google Play: https://play.google.com/store/apps/details?id=link.beancount.mobile
-  - Permissions: Read and write to external storage
 - Cashier
   - Javascript, Vue
   - Source: https://gitlab.com/alensiljak/cashier
@@ -31,8 +12,27 @@ Here are some of the projects pushing forward in this frontier.
   - Typescript, Ionic
   - Status: "This project is currently NOT ready for end-user use!"
   - Source: https://gitlab.com/alex_ford/beancount-ionic
+- Beancount Mobile
+  - Typescript, React
+  - Source: https://github.com/xuhcc/beancount-mobile
+  - Google Play: https://play.google.com/store/apps/details?id=link.beancount.mobile
+  - Permissions: Read and write to external storage
+- cone
+  - Dart, Flutter
+  - Status: "Warning: the app occasionally does not save a transaction to
+    file; see https://github.com/bradyt/cone/issues/23"
+  - Source: https://github.com/bradyt/cone/
+  - F-Droid: https://f-droid.org/packages/info.tangential.cone/
+  - Google Play: https://play.google.com/store/apps/details?id=info.tangential.cone
+  - Permissions: None
 - Ledger Expense Tracking
   - Java, Android
   - Status: "This app is in development. It may be unstable."
   - Source: https://github.com/jduepmeier/ledger-app
   - Google Play: https://play.google.com/store/apps/details?id=com.mpease.ledger
+- MoLe
+  - Java, Android
+  - Status: "MoLe is known to work with hledger-web versions 1.10 and 1.14."
+  - Website: https://mole.ktnx.net
+  - F-Droid: https://f-droid.org/en/packages/net.ktnx.mobileledger/
+  - Permissions: Internet
