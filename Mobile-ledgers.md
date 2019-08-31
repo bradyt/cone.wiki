@@ -5,20 +5,31 @@ Here are some of the projects pushing forward in this frontier.
 (A similar list is kept at https://plaintextaccounting.org/#ui-mobile.)
 
 - cone
-  - https://github.com/bradyt/cone/
-  - https://f-droid.org/packages/info.tangential.cone/
-  - https://play.google.com/store/apps/details?id=info.tangential.cone
+  - Dart, Flutter
+  - Status: "Warning: the app occasionally does not save a transaction to
+    file; see https://github.com/bradyt/cone/issues/23"
+  - Source: https://github.com/bradyt/cone/
+  - F-Droid: https://f-droid.org/packages/info.tangential.cone/
+  - Google Play: https://play.google.com/store/apps/details?id=info.tangential.cone
 - MoLe
-  - https://mole.ktnx.net
-  - https://f-droid.org/en/packages/net.ktnx.mobileledger/
+  - Java, Android
+  - Status: "MoLe is known to work with hledger-web versions 1.10 and 1.14."
+  - Website: https://mole.ktnx.net
+  - F-Droid: https://f-droid.org/en/packages/net.ktnx.mobileledger/
 - Beancount Mobile
-  - https://github.com/xuhcc/beancount-mobile
-  - https://play.google.com/store/apps/details?id=link.beancount.mobile
+  - Typescript, React
+  - Source: https://github.com/xuhcc/beancount-mobile
+  - Google Play: https://play.google.com/store/apps/details?id=link.beancount.mobile
 - Cashier
-  - https://gitlab.com/alensiljak/cashier
-  - https://cashier.alensiljak.eu.org/favourites
+  - Javascript, Vue
+  - Source: https://gitlab.com/alensiljak/cashier
+  - PWA: https://cashier.alensiljak.eu.org/favourites
 - Beancount Ionic
-  - https://gitlab.com/alex_ford/beancount-ionic
+  - Typescript, Ionic
+  - Status: "This project is currently NOT ready for end-user use!"
+  - Source: https://gitlab.com/alex_ford/beancount-ionic
 - Ledger Expense Tracking
-  - https://github.com/jduepmeier/ledger-app
-  - https://play.google.com/store/apps/details?id=com.mpease.ledger
+  - Java, Android
+  - Status: "This app is in development. It may be unstable."
+  - Source: https://github.com/jduepmeier/ledger-app
+  - Google Play: https://play.google.com/store/apps/details?id=com.mpease.ledger
