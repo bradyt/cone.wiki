@@ -2,7 +2,8 @@
 The ecosystem of mobile-friendly plain text ledger apps is very young.
 Here are some of the projects pushing forward in this frontier.
 
-(A similar list is kept at https://plaintextaccounting.org/#ui-mobile.)
+(Similar lists are kept at https://plaintextaccounting.org/#ui-mobile
+and https://hledger.org/mobile-apps.html.)
 
 - Beancount Ionic
   - Made with:
