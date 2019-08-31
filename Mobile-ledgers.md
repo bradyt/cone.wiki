@@ -4,10 +4,6 @@ Here are some of the projects pushing forward in this frontier.
 
 (A similar list is kept at https://plaintextaccounting.org/#ui-mobile.)
 
-- Cashier
-  - Javascript, Vue
-  - Source: https://gitlab.com/alensiljak/cashier
-  - PWA: https://cashier.alensiljak.eu.org/favourites
 - Beancount Ionic
   - Typescript, Ionic
   - Status: "This project is currently NOT ready for end-user use!"
@@ -17,6 +13,10 @@ Here are some of the projects pushing forward in this frontier.
   - Source: https://github.com/xuhcc/beancount-mobile
   - Google Play: https://play.google.com/store/apps/details?id=link.beancount.mobile
   - Permissions: Read and write to external storage
+- Cashier
+  - Javascript, Vue
+  - Source: https://gitlab.com/alensiljak/cashier
+  - PWA: https://cashier.alensiljak.eu.org/favourites
 - cone
   - Dart, Flutter
   - Status: "Warning: the app occasionally does not save a transaction to
