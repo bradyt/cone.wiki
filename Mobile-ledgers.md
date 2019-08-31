@@ -11,15 +11,18 @@ Here are some of the projects pushing forward in this frontier.
   - Source: https://github.com/bradyt/cone/
   - F-Droid: https://f-droid.org/packages/info.tangential.cone/
   - Google Play: https://play.google.com/store/apps/details?id=info.tangential.cone
+  - Permissions: None
 - MoLe
   - Java, Android
   - Status: "MoLe is known to work with hledger-web versions 1.10 and 1.14."
   - Website: https://mole.ktnx.net
   - F-Droid: https://f-droid.org/en/packages/net.ktnx.mobileledger/
+  - Permissions: Internet
 - Beancount Mobile
   - Typescript, React
   - Source: https://github.com/xuhcc/beancount-mobile
   - Google Play: https://play.google.com/store/apps/details?id=link.beancount.mobile
+  - Permissions: Read and write to external storage
 - Cashier
   - Javascript, Vue
   - Source: https://gitlab.com/alensiljak/cashier
