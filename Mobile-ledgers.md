@@ -7,6 +7,7 @@ Here are some of the projects pushing forward in this frontier.
 - Beancount Ionic
   - Made with:
     - [Typescript](https://wikipedia.org/wiki/TypeScript)
+    - [Angular](https://wikipedia.org/wiki/Angular_%28web_framework%29)
     - [Ionic](https://wikipedia.org/wiki/Ionic_%28mobile_app_framework%29)
   - Status: "This project is currently NOT ready for end-user use!"
   - Source: https://gitlab.com/alex_ford/beancount-ionic
