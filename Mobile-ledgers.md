@@ -13,7 +13,7 @@ Here are some of the projects pushing forward in this frontier.
   - Source: https://gitlab.com/alex_ford/beancount-ionic
 - Beancount Mobile
   - Made with:
-    - [Typescript](https://wikipedia.org/wiki/TypeScript), https://www.typescriptlang.org
+    - [Typescript][t], [Wikipedia][tw]
     - [Angular](https://wikipedia.org/wiki/Angular_%28web_framework%29), https://angular.io
     - [NativeScript](https://wikipedia.org/wiki/NativeScript), https://www.nativescript.org
   - Source: https://github.com/xuhcc/beancount-mobile
@@ -51,3 +51,6 @@ Here are some of the projects pushing forward in this frontier.
   - Website: https://mole.ktnx.net
   - F-Droid: https://f-droid.org/en/packages/net.ktnx.mobileledger/
   - Permissions: Internet
+
+[tw]: https://wikipedia.org/wiki/TypeScript
+[t]: https://www.typescriptlang.org
