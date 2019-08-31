@@ -38,14 +38,14 @@ and https://hledger.org/mobile-apps.html.)
   - Permissions: None
 - Ledger Expense Tracking
   - Made with:
-    - [Wikipedia/Java][j2w]
+    - [Java][j2w]
     - [Android SDK][a2], [Wikipedia][a2w]
   - Status: "This app is in development. It may be unstable."
   - Source: https://github.com/jduepmeier/ledger-app
   - Google Play: https://play.google.com/store/apps/details?id=com.mpease.ledger
 - MoLe
   - Made with:
-    - [Wikipedia/Java][j2w]
+    - [Java][j2w]
     - [Android SDK][a2], [Wikipedia][a2w]
   - Status: "MoLe is known to work with hledger-web versions 1.10 and 1.14."
   - Requires: Serving hledger-web
