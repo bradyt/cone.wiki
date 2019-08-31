@@ -39,7 +39,6 @@ Here are some of the projects pushing forward in this frontier.
   - Made with:
     - [Java](https://en.wikipedia.org/wiki/Java_%28programming_language%29)
     - [Android SDK](https://wikipedia.org/wiki/Android_software_development)
-  - Language: Java
   - Status: "This app is in development. It may be unstable."
   - Source: https://github.com/jduepmeier/ledger-app
   - Google Play: https://play.google.com/store/apps/details?id=com.mpease.ledger
