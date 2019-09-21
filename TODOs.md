@@ -7,6 +7,10 @@
 
 ## TODO later
 
+- [ ] research Focus widgets, API, in hopes of some simplifications
+- [ ] try SelectableText
+- [ ] try LicensePage widget
+- [ ] try on raw key input to make TAB key work
 - [ ] planning on removing the complicated logic that tries to guess
       at user's locale for initial value of default currency. it was
       tangled with the logic to get the locale for language.
