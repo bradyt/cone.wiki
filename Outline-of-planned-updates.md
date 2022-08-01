@@ -16,3 +16,9 @@ filling out motivation for each step.
 - Bump flutter_typeahead versions
 - Recreate cone_android/android to satisfy v2 embedding
 - Update shared preferences
+- Remove usage of flutter_typeahead's closeSuggestionBoxControllers
+- Update flutter_typeahead bounds from ^4.0.0 to ^5.0.0, to fix null check errors
+- Switch from -a java to -a kotlin
+- Remove `always_specify_types` from cone_android
+- Try to switch from flutter_typeahead to Autocomplete
+- Try to convert uri_picker to use `file_picker_writable` and `file_chooser`
